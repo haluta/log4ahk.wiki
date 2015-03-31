@@ -5,10 +5,10 @@ Welcome to the log4ahk wiki!
 Functions and Classes
 ---------------------
 
-* class logger
-* class appender
-* class layout
-* class level
+* [[class logger]]
+* [[class appender]]
+* [[class layout]]
+* [[class level]]
 
 
 
