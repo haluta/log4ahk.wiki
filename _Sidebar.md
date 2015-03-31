@@ -1,1 +1,1 @@
-test
+https://github.com/haluta/log4ahk/wiki/_Sidebar/_edit#
